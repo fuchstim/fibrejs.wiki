@@ -1,8 +1,8 @@
 To easily define, validate, and serialize node input and output types, fibre_ uses a concept called `Wrapped Types`.
-Generally, wrapped types consist of two part:
+Generally, wrapped types consist of two parts:
 
 * Their native (`unwrapped`) shape and value
-* Their `wrapped` shape and value, including validator functions
+* Their `wrapped` shape and value, including validator and wrap / unwrap functions
 
 ### Built-in types
 
