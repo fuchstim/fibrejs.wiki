@@ -18,7 +18,7 @@ const engine = new Engine({
 
 ```
 
-> To instantiate the engine with one or more custom nodes, read \<custom nodes\>
+> To instantiate the engine with one or more custom nodes, read [Creating Custom Nodes](https://github.com/fuchstim/fibrejs/wiki/Creating-Custom-Nodes)
 
 ## Editor
 ### Installation
