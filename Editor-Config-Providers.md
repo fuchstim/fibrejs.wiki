@@ -1,6 +1,7 @@
 The ConfigProvider is used to load, save, and version the fibre_ engine's configuration.
 
 **Example implementation:**
+
 ```typescript
 import { ConfigProvider, Types } from '@fibrejs/engine';
 
