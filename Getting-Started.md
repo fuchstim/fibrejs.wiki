@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Engine
 ### Installation
 To install the fibre_ engine, run `npm install --save @fibrejs/engine`
