@@ -41,7 +41,7 @@ app.use(
     name: 'fibre_', // Required: Name of your application, displayed in the page title and sidebar
     nameShort: 'f_', // Required: Short version (1-3 characters) of your application name
     apiPath: '/api', // Optional, defaults to '/api': The editor will serve it's API on this subpath
-    authenticationProvider: undefined, // Optional, defaults to an anonymous authentication provider: see 
+    authenticationProvider: undefined, // Optional, defaults to an anonymous authentication provider: See below for more information 
   })
 );
 ```
