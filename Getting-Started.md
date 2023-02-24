@@ -46,5 +46,5 @@ app.use(
 );
 ```
 
-> If you want to register the editor on a basepath other than the root path, you can use `app.use('/some/path', createMiddleware())` to do that.
+> If you want to register the editor on a basepath other than the root path, you can use `app.use('/some/path', createMiddleware())` to do that.  
 > For more information about custom authentication providers, see [here](https://github.com/fuchstim/fibrejs/wiki/Custom-Editor-Authentication-Providers)
