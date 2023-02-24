@@ -41,9 +41,10 @@ app.use(
     name: 'fibre_', // Required: Name of your application, displayed in the page title and sidebar
     nameShort: 'f_', // Required: Short version (1-3 characters) of your application name
     apiPath: '/api', // Optional, defaults to '/api': The editor will serve it's API on this subpath
-    authenticationProvider: undefined, // Optional, defaults to an anonymous authentication provider: see [Custom Editor Authentication Providers](https://github.com/fuchstim/fibrejs/wiki/Custom-Editor-Authentication-Providers)
+    authenticationProvider: undefined, // Optional, defaults to an anonymous authentication provider: see 
   })
 );
 ```
 
 > If you want to register the editor on a basepath other than the root path, you can use `app.use('/some/path', createMiddleware())` to do that.
+> For more information about custom authentication providers, see [here](https://github.com/fuchstim/fibrejs/wiki/Custom-Editor-Authentication-Providers)
