@@ -16,7 +16,7 @@ const engine = new Engine({
 
 ```
 
-> For more information about custom ConfigProviders, see [here](https://github.com/fuchstim/fibrejs/wiki/Editor-Config-Providers)
+> For more information about custom ConfigProviders, see [here](https://github.com/fuchstim/fibrejs/wiki/Editor-Config-Providers)  
 > To instantiate the engine with one or more custom nodes, read [Creating Custom Nodes](https://github.com/fuchstim/fibrejs/wiki/Creating-Custom-Nodes)
 
 ## Editor
